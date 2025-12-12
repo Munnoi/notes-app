@@ -1,0 +1,384 @@
+/**
+ * App Component Styles
+ * Styles for the main App component and all child components
+ */
+
+/* ========================================
+   App Layout
+   ======================================== */
+
+/* Main app container */
+.app {
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+}
+
+/* App header styles */
+.app-header {
+  background: linear-gradient(135deg, var(--primary-color), #6a5acd);
+  color: white;
+  padding: var(--spacing-xl) var(--spacing-md);
+  text-align: center;
+  box-shadow: var(--shadow-md);
+}
+
+.app-header h1 {
+  font-size: 2.5rem;
+  margin-bottom: var(--spacing-xs);
+  font-weight: 700;
+}
+
+.app-header p {
+  font-size: 1.1rem;
+  opacity: 0.9;
+}
+
+/* Main content area */
+.app-main {
+  flex: 1;
+  max-width: 800px;
+  width: 100%;
+  margin: 0 auto;
+  padding: var(--spacing-xl) var(--spacing-md);
+}
+
+/* App footer styles */
+.app-footer {
+  background-color: var(--card-bg);
+  padding: var(--spacing-md);
+  text-align: center;
+  color: var(--text-muted);
+  border-top: 1px solid var(--border-color);
+}
+
+/* ========================================
+   Error Banner
+   ======================================== */
+
+.error-banner {
+  background-color: #fff5f5;
+  border: 1px solid var(--danger-color);
+  color: var(--danger-color);
+  padding: var(--spacing-md);
+  border-radius: var(--radius-md);
+  margin-bottom: var(--spacing-lg);
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.error-dismiss {
+  background: none;
+  color: var(--danger-color);
+  font-size: 1.5rem;
+  padding: 0 var(--spacing-sm);
+  line-height: 1;
+}
+
+.error-dismiss:hover {
+  opacity: 0.7;
+}
+
+/* ========================================
+   Form Section
+   ======================================== */
+
+.form-section {
+  margin-bottom: var(--spacing-xl);
+}
+
+/* Note form container */
+.note-form {
+  background-color: var(--card-bg);
+  padding: var(--spacing-lg);
+  border-radius: var(--radius-lg);
+  box-shadow: var(--shadow-md);
+}
+
+.note-form h2 {
+  color: var(--text-primary);
+  margin-bottom: var(--spacing-lg);
+  font-size: 1.5rem;
+  border-bottom: 2px solid var(--primary-color);
+  padding-bottom: var(--spacing-sm);
+}
+
+/* Form group - contains label and input */
+.form-group {
+  margin-bottom: var(--spacing-md);
+}
+
+.form-group label {
+  display: block;
+  margin-bottom: var(--spacing-xs);
+  font-weight: 600;
+  color: var(--text-secondary);
+}
+
+/* Input and textarea styles */
+.form-group input,
+.form-group textarea {
+  width: 100%;
+  padding: var(--spacing-sm) var(--spacing-md);
+  border: 2px solid var(--border-color);
+  border-radius: var(--radius-md);
+  background-color: var(--input-bg);
+  transition: border-color var(--transition-fast), box-shadow var(--transition-fast);
+}
+
+/* Focus states for inputs */
+.form-group input:focus,
+.form-group textarea:focus {
+  border-color: var(--border-focus);
+  box-shadow: 0 0 0 3px rgba(74, 144, 217, 0.1);
+}
+
+/* Textarea specific styles */
+.form-group textarea {
+  resize: vertical; /* Allow vertical resizing only */
+  min-height: 120px;
+}
+
+/* Disabled input styles */
+.form-group input:disabled,
+.form-group textarea:disabled {
+  background-color: #f5f5f5;
+  cursor: not-allowed;
+}
+
+/* Form error message */
+.error-message {
+  background-color: #fff5f5;
+  color: var(--danger-color);
+  padding: var(--spacing-sm) var(--spacing-md);
+  border-radius: var(--radius-sm);
+  margin-bottom: var(--spacing-md);
+  font-size: 0.9rem;
+}
+
+/* Form action buttons container */
+.form-actions {
+  display: flex;
+  gap: var(--spacing-sm);
+  margin-top: var(--spacing-lg);
+}
+
+/* ========================================
+   Button Styles
+   ======================================== */
+
+/* Base button styles */
+.btn {
+  padding: var(--spacing-sm) var(--spacing-lg);
+  border-radius: var(--radius-md);
+  font-weight: 600;
+  transition: all var(--transition-fast);
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+}
+
+/* Primary button (Create/Update) */
+.btn-primary {
+  background-color: var(--primary-color);
+  color: white;
+}
+
+.btn-primary:hover:not(:disabled) {
+  background-color: var(--primary-hover);
+  transform: translateY(-1px);
+  box-shadow: var(--shadow-sm);
+}
+
+/* Secondary button (Cancel) */
+.btn-secondary {
+  background-color: var(--secondary-color);
+  color: white;
+}
+
+.btn-secondary:hover:not(:disabled) {
+  background-color: #5a6268;
+}
+
+/* Edit button */
+.btn-edit {
+  background-color: transparent;
+  color: var(--primary-color);
+  padding: var(--spacing-xs) var(--spacing-sm);
+  font-size: 0.9rem;
+}
+
+.btn-edit:hover {
+  background-color: rgba(74, 144, 217, 0.1);
+}
+
+/* Delete button */
+.btn-delete {
+  background-color: transparent;
+  color: var(--danger-color);
+  padding: var(--spacing-xs) var(--spacing-sm);
+  font-size: 0.9rem;
+}
+
+.btn-delete:hover {
+  background-color: rgba(220, 53, 69, 0.1);
+}
+
+/* Disabled button styles */
+.btn:disabled {
+  opacity: 0.6;
+  cursor: not-allowed;
+  transform: none;
+}
+
+/* ========================================
+   Notes Section
+   ======================================== */
+
+.notes-section h2 {
+  color: var(--text-primary);
+  margin-bottom: var(--spacing-lg);
+  font-size: 1.5rem;
+}
+
+/* Notes list container */
+.notes-list {
+  display: grid;
+  gap: var(--spacing-md);
+}
+
+/* Message for empty/loading states */
+.notes-list-message {
+  text-align: center;
+  padding: var(--spacing-xl);
+  color: var(--text-muted);
+  background-color: var(--card-bg);
+  border-radius: var(--radius-lg);
+  box-shadow: var(--shadow-sm);
+}
+
+/* ========================================
+   Note Card Styles
+   ======================================== */
+
+/* Individual note card */
+.note-card {
+  background-color: var(--card-bg);
+  border-radius: var(--radius-lg);
+  box-shadow: var(--shadow-sm);
+  padding: var(--spacing-lg);
+  transition: box-shadow var(--transition-normal), transform var(--transition-normal);
+}
+
+/* Hover effect for note cards */
+.note-card:hover {
+  box-shadow: var(--shadow-md);
+  transform: translateY(-2px);
+}
+
+/* Note card header - title and actions */
+.note-card-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  margin-bottom: var(--spacing-md);
+}
+
+/* Note title */
+.note-title {
+  color: var(--text-primary);
+  font-size: 1.25rem;
+  word-break: break-word; /* Handle long titles */
+  flex: 1;
+  margin-right: var(--spacing-md);
+}
+
+/* Note action buttons container */
+.note-actions {
+  display: flex;
+  gap: var(--spacing-xs);
+  flex-shrink: 0; /* Prevent buttons from shrinking */
+}
+
+/* Note content area */
+.note-content {
+  color: var(--text-secondary);
+  margin-bottom: var(--spacing-md);
+}
+
+.note-content p {
+  white-space: pre-wrap; /* Preserve line breaks from user input */
+  word-break: break-word; /* Handle long words */
+}
+
+/* Note card footer - timestamps */
+.note-card-footer {
+  display: flex;
+  flex-wrap: wrap;
+  gap: var(--spacing-md);
+  padding-top: var(--spacing-md);
+  border-top: 1px solid var(--border-color);
+}
+
+/* Timestamp styles */
+.note-date {
+  font-size: 0.85rem;
+  color: var(--text-muted);
+}
+
+/* ========================================
+   Responsive Design
+   ======================================== */
+
+/* Tablet and larger phones */
+@media (max-width: 768px) {
+  .app-header h1 {
+    font-size: 2rem;
+  }
+
+  .app-main {
+    padding: var(--spacing-lg) var(--spacing-md);
+  }
+
+  .note-card-header {
+    flex-direction: column;
+  }
+
+  .note-title {
+    margin-right: 0;
+    margin-bottom: var(--spacing-sm);
+  }
+
+  .note-actions {
+    align-self: flex-end;
+  }
+}
+
+/* Small phones */
+@media (max-width: 480px) {
+  .app-header {
+    padding: var(--spacing-lg) var(--spacing-sm);
+  }
+
+  .app-header h1 {
+    font-size: 1.75rem;
+  }
+
+  .note-form {
+    padding: var(--spacing-md);
+  }
+
+  .form-actions {
+    flex-direction: column;
+  }
+
+  .btn {
+    width: 100%;
+  }
+
+  .note-card-footer {
+    flex-direction: column;
+    gap: var(--spacing-xs);
+  }
+}

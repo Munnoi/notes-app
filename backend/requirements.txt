@@ -1,0 +1,16 @@
+# FastAPI - Modern, fast web framework for building APIs
+fastapi==0.104.1
+
+# Uvicorn - ASGI server to run FastAPI application
+uvicorn==0.24.0
+
+# Motor - Async MongoDB driver for Python
+motor==3.3.2
+
+# Pydantic - Data validation using Python type annotations
+pydantic==2.5.2
+
+# Python-dotenv - Load environment variables from .env file
+python-dotenv==1.0.0
+
+# CORS middleware support
