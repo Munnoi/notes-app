@@ -33,7 +33,7 @@ app.add_middleware(
     CORSMiddleware,
     # Allow requests from React development server
     # In production, replace with your actual frontend URL
-    allow_origins=["http://localhost:3000", "http://localhost:5173"],
+    allow_origins=["*"],
     # Allow credentials (cookies, authorization headers)
     allow_credentials=True,
     # Allow all HTTP methods (GET, POST, PUT, DELETE, etc.)

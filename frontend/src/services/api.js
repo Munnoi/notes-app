@@ -8,9 +8,9 @@
 import axios from 'axios';
 
 // Base URL for the FastAPI backend
-// In development, FastAPI runs on localhost:8000
-// In production, replace this with your actual API URL
-const API_BASE_URL = 'http://localhost:8000';
+// In production (Vercel), set VITE_API_URL to your Render Backend URL
+// In Docker, it defaults to '/api' which Nginx proxies
+const API_BASE_URL = import.meta.env.VITE_API_URL || '/api';
 
 // Create an axios instance with default configuration
 // This allows us to set base URL and headers once
